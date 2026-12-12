@@ -1446,29 +1446,6 @@ PODS:
     - ReactCommon/turbomodule/core
     - ReactNativeDependencies
     - Yoga
-  - react-native-webview (14.0.1):
-    - hermes-engine
-    - RCTRequired
-    - RCTTypeSafety
-    - React-bridging
-    - React-Core
-    - React-Core-prebuilt
-    - React-cxxstableapi
-    - React-debug
-    - React-Fabric
-    - React-featureflags
-    - React-graphics
-    - React-ImageManager
-    - React-jsi
-    - React-NativeModulesApple
-    - React-RCTFabric
-    - React-renderercss
-    - React-rendererdebug
-    - React-utils
-    - ReactCodegen
-    - ReactCommon/turbomodule/core
-    - ReactNativeDependencies
-    - Yoga
   - React-NativeModulesApple (0.88.2):
     - hermes-engine
     - React-bridging
@@ -1967,7 +1944,6 @@ DEPENDENCIES:
   - React-mutationobservernativemodule (from `../node_modules/react-native/ReactCommon/react/nativemodule/mutationobserver`)
   - react-native-config (from `../node_modules/react-native-config`)
   - react-native-safe-area-context (from `../node_modules/react-native-safe-area-context`)
-  - react-native-webview (from `../node_modules/react-native-webview`)
   - React-NativeModulesApple (from `../node_modules/react-native/ReactCommon/react/nativemodule/core/platform/ios`)
   - React-networking (from `../node_modules/react-native/ReactCommon/react/networking`)
   - React-oscompat (from `../node_modules/react-native/ReactCommon/oscompat`)
@@ -2109,8 +2085,6 @@ EXTERNAL SOURCES:
     :path: "../node_modules/react-native-config"
   react-native-safe-area-context:
     :path: "../node_modules/react-native-safe-area-context"
-  react-native-webview:
-    :path: "../node_modules/react-native-webview"
   React-NativeModulesApple:
     :path: "../node_modules/react-native/ReactCommon/react/nativemodule/core/platform/ios"
   React-networking:
@@ -2242,7 +2216,6 @@ SPEC CHECKSUMS:
   React-mutationobservernativemodule: 20621ea54ce4c0995301e23a7c7fbef5087ec3f9
   react-native-config: e4c06d90c3c9de69dd2c44e35e8acd1cfc389786
   react-native-safe-area-context: f0a72873520949c9284ae231bc5237ad5bf38c1a
-  react-native-webview: c1eb57403c0a615393401eef759c483a469997e8
   React-NativeModulesApple: 0fc4fa2428af6e363d39be3db0f18080e35904e7
   React-networking: 105c6b3e50d60d4af83f6554b32e51d83ad3cbe4
   React-oscompat: 119f5bf0fe5943eaaad85b8862b95c786a99a335
