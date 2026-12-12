@@ -1,7 +1,5 @@
 import {NavigationContainer} from '@react-navigation/native';
 import {createNativeStackNavigator} from '@react-navigation/native-stack';
-import {useAuth0} from 'react-native-auth0';
-import {LoginPage} from './Pages/LoginPage';
 import {LandingPage} from './Pages/LandingPage';
 import {PaymentPage} from './Pages/PaymentPage';
 import {LoanList} from './Pages/LoanList';
@@ -25,24 +23,11 @@ export const screens: {
   },
 ];
 
-export type RootStackParamList = {
-  Login: undefined;
-};
-
 export type AuthenticatedRootStackParamList = {
   Landing: undefined;
   Payment: undefined;
   LoanList: undefined;
   KeyboardTest: undefined;
-};
-
-const LoginStack = () => {
-  const Stack = createNativeStackNavigator<RootStackParamList>();
-  return (
-    <Stack.Navigator initialRouteName="Login">
-      <Stack.Screen name="Login" component={LoginPage} />
-    </Stack.Navigator>
-  );
 };
 
 const AuthenticatedStack = () => {
@@ -58,10 +43,8 @@ const AuthenticatedStack = () => {
 };
 
 export const AppStack = () => {
-  const {user} = useAuth0();
   return (
     <NavigationContainer>
-      {/* {user ? <AuthenticatedStack /> : <LoginStack />} */}
       <AuthenticatedStack />
     </NavigationContainer>
   );

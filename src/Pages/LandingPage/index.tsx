@@ -1,15 +1,7 @@
-import {
-  Button,
-  FlatList,
-  Pressable,
-  SafeAreaView,
-  Text,
-  View,
-} from 'react-native';
+import {FlatList, Pressable, SafeAreaView, Text, View} from 'react-native';
 import {NativeStackNavigationProp} from '@react-navigation/native-stack';
-import React, {useEffect} from 'react';
+import React from 'react';
 import {SafeAreaProvider} from 'react-native-safe-area-context';
-import {useAuth0} from 'react-native-auth0';
 import {AuthenticatedRootStackParamList, screens} from '../../AppStack';
 import {Divider} from '../../Component/Divider';
 
@@ -18,22 +10,6 @@ export const LandingPage = ({
 }: {
   navigation: NativeStackNavigationProp<AuthenticatedRootStackParamList>;
 }) => {
-  const {clearSession} = useAuth0();
-
-  const onLogout = async () => {
-    try {
-      await clearSession();
-    } catch (e) {
-      console.log('Log out cancelled');
-    }
-  };
-
-  useEffect(() => {
-    navigation.setOptions({
-      headerRight: () => <Button title="Logout" onPress={onLogout} />,
-    });
-  }, [navigation]);
-
   return (
     <SafeAreaProvider>
       <SafeAreaView>
