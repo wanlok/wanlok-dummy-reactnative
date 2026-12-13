@@ -1,4 +1,8 @@
 {
   "name": "Dummy",
-  "displayName": "Dummy"
+  "displayName": "Dummy",
+  "expo": {
+    "scheme": "dummy",
+    "plugins": ["expo-router"]
+  }
 }
