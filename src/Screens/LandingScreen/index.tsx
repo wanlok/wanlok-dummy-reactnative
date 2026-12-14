@@ -4,7 +4,7 @@ import React from 'react';
 import {AuthenticatedRootStackParamList, screens} from '../../AppStack';
 import {Divider} from '../../Component/Divider';
 
-export const LandingPage = ({
+export const LandingScreen = ({
   navigation,
 }: {
   navigation: NativeStackNavigationProp<AuthenticatedRootStackParamList>;

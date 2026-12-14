@@ -14,7 +14,7 @@ const styles = StyleSheet.create({
   },
 });
 
-export const Settings = () => {
+export const SettingsScreen = () => {
   return (
     <View style={styles.container}>
       <Text style={styles.text}>Settings</Text>

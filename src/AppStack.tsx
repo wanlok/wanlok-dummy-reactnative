@@ -2,9 +2,9 @@ import {Platform} from 'react-native';
 import {NavigationContainer} from '@react-navigation/native';
 import {createNativeBottomTabNavigator} from '@react-navigation/bottom-tabs/unstable';
 import {createNativeStackNavigator} from '@react-navigation/native-stack';
-import {LandingPage} from './Pages/LandingPage';
-import {LoanList} from './Pages/LoanList';
-import {Settings} from './Pages/Settings';
+import {LandingScreen} from './Screens/LandingScreen';
+import {LoanListScreen} from './Screens/LoanListScreen';
+import {SettingsScreen} from './Screens/SettingsScreen';
 
 export const screens: {
   name: string;
@@ -25,8 +25,8 @@ const AuthenticatedStack = () => {
   const Stack = createNativeStackNavigator<AuthenticatedRootStackParamList>();
   return (
     <Stack.Navigator initialRouteName="Landing">
-      <Stack.Screen name="Landing" component={LandingPage} />
-      <Stack.Screen name="LoanList" component={LoanList} />
+      <Stack.Screen name="Landing" component={LandingScreen} />
+      <Stack.Screen name="LoanList" component={LoanListScreen} />
     </Stack.Navigator>
   );
 };
@@ -53,7 +53,7 @@ const MainTabs = () => {
       />
       <Tab.Screen
         name="Settings"
-        component={Settings}
+        component={SettingsScreen}
         options={{
           tabBarIcon: Platform.select({
             ios: {type: 'sfSymbol', name: 'gearshape'},

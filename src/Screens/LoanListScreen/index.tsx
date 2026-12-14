@@ -110,7 +110,7 @@ const styles = StyleSheet.create({
   },
 });
 
-export const LoanList = () => {
+export const LoanListScreen = () => {
   return (
     <FlatList
       data={data}
