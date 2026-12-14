@@ -1,3 +1,4 @@
+import {Platform} from 'react-native';
 import {NavigationContainer} from '@react-navigation/native';
 import {createNativeBottomTabNavigator} from '@react-navigation/bottom-tabs/unstable';
 import {createNativeStackNavigator} from '@react-navigation/native-stack';
@@ -44,14 +45,20 @@ const MainTabs = () => {
         component={AuthenticatedStack}
         options={{
           headerShown: false,
-          tabBarIcon: {type: 'sfSymbol', name: 'list.bullet'},
+          tabBarIcon: Platform.select({
+            ios: {type: 'sfSymbol', name: 'list.bullet'},
+            default: {type: 'image', source: {uri: 'ic_tab_list'}},
+          }),
         }}
       />
       <Tab.Screen
         name="Settings"
         component={Settings}
         options={{
-          tabBarIcon: {type: 'sfSymbol', name: 'gearshape'},
+          tabBarIcon: Platform.select({
+            ios: {type: 'sfSymbol', name: 'gearshape'},
+            default: {type: 'image', source: {uri: 'ic_tab_settings'}},
+          }),
         }}
       />
     </Tab.Navigator>
