@@ -1,0 +1,67 @@
+import {NavigationContainer} from '@react-navigation/native';
+import {createNativeBottomTabNavigator} from '@react-navigation/bottom-tabs/unstable';
+import {createNativeStackNavigator} from '@react-navigation/native-stack';
+import {LandingPage} from './Pages/LandingPage';
+import {LoanList} from './Pages/LoanList';
+import {Settings} from './Pages/Settings';
+
+export const screens: {
+  name: string;
+  screen: any;
+}[] = [
+  {
+    name: 'Loan List',
+    screen: 'LoanList',
+  },
+];
+
+export type AuthenticatedRootStackParamList = {
+  Landing: undefined;
+  LoanList: undefined;
+};
+
+const AuthenticatedStack = () => {
+  const Stack = createNativeStackNavigator<AuthenticatedRootStackParamList>();
+  return (
+    <Stack.Navigator initialRouteName="Landing">
+      <Stack.Screen name="Landing" component={LandingPage} />
+      <Stack.Screen name="LoanList" component={LoanList} />
+    </Stack.Navigator>
+  );
+};
+
+export type MainTabParamList = {
+  Test: undefined;
+  Settings: undefined;
+};
+
+const MainTabs = () => {
+  const Tab = createNativeBottomTabNavigator<MainTabParamList>();
+  return (
+    <Tab.Navigator>
+      <Tab.Screen
+        name="Test"
+        component={AuthenticatedStack}
+        options={{
+          headerShown: false,
+          tabBarIcon: {type: 'sfSymbol', name: 'list.bullet'},
+        }}
+      />
+      <Tab.Screen
+        name="Settings"
+        component={Settings}
+        options={{
+          tabBarIcon: {type: 'sfSymbol', name: 'gearshape'},
+        }}
+      />
+    </Tab.Navigator>
+  );
+};
+
+export const AppStack = () => {
+  return (
+    <NavigationContainer>
+      <MainTabs />
+    </NavigationContainer>
+  );
+};

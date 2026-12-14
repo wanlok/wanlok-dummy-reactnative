@@ -10,7 +10,7 @@ class AppDelegate: ExpoAppDelegate, ExpoReactNativeFactoryProvider {
 
   var reactNativeDelegate: ReactNativeDelegate?
   var reactNativeFactory: RCTReactNativeFactory?
-  let reactNativeFactoryModuleName = "main"
+  let reactNativeFactoryModuleName = "Dummy"
 
   override func application(
     _ application: UIApplication,

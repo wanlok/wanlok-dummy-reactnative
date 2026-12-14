@@ -1,47 +1,49 @@
-import { FlatList, Pressable, Text, View } from 'react-native';
-import { useRouter } from 'expo-router';
+import {FlatList, Pressable, SafeAreaView, Text, View} from 'react-native';
+import {NativeStackNavigationProp} from '@react-navigation/native-stack';
 import React from 'react';
-import { Divider } from '../../Component/Divider';
+import {SafeAreaProvider} from 'react-native-safe-area-context';
+import {AuthenticatedRootStackParamList, screens} from '../../AppStack';
+import {Divider} from '../../Component/Divider';
 
-const screens = [
-  {
-    name: 'Loan List',
-    href: '/loan-list',
-  },
-] as const;
-
-export const LandingPage = () => {
-  const router = useRouter();
+export const LandingPage = ({
+  navigation,
+}: {
+  navigation: NativeStackNavigationProp<AuthenticatedRootStackParamList>;
+}) => {
   return (
-    <FlatList
-      data={screens}
-      renderItem={({ item, index }) => (
-        <Pressable
-          android_ripple={{ color: 'blue' }}
-          onPress={() => {
-            router.push(item.href);
-          }}
+    <SafeAreaProvider>
+      <SafeAreaView>
+        <FlatList
           style={{
-            backgroundColor: 'white',
+            height: '100%',
           }}
-        >
-          {index > 0 && <Divider />}
-          <View
-            style={{
-              padding: 16,
-            }}
-          >
-            <Text
-              style={{
-                fontSize: 16,
+          data={screens}
+          renderItem={({item, index}) => (
+            <Pressable
+              android_ripple={{color: 'blue'}}
+              onPress={() => {
+                navigation.navigate(item.screen);
               }}
-            >
-              {item.name}
-            </Text>
-          </View>
-        </Pressable>
-      )}
-      keyExtractor={(_, index) => `navigationItem${index}`}
-    />
+              style={{
+                backgroundColor: 'white',
+              }}>
+              {index > 0 && <Divider />}
+              <View
+                style={{
+                  padding: 16,
+                }}>
+                <Text
+                  style={{
+                    fontSize: 16,
+                  }}>
+                  {item.name}
+                </Text>
+              </View>
+            </Pressable>
+          )}
+          keyExtractor={(_, index) => `navigationItem${index}`}
+        />
+      </SafeAreaView>
+    </SafeAreaProvider>
   );
 };

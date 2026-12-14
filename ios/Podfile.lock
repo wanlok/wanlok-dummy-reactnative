@@ -40,11 +40,7 @@ PODS:
     - ExpoModulesCore
   - ExpoFont (58.0.12):
     - ExpoModulesCore
-  - ExpoGlassEffect (58.0.6):
-    - ExpoModulesCore
   - ExpoKeepAwake (58.0.4):
-    - ExpoModulesCore
-  - ExpoLinking (58.0.17):
     - ExpoModulesCore
   - ExpoLogBox (58.0.16):
     - React-Core
@@ -79,11 +75,6 @@ PODS:
   - ExpoModulesWorklets (58.2.2):
     - ExpoModulesCore
     - ExpoModulesJSI
-  - ExpoRouter (58.1.0):
-    - ExpoModulesCore
-    - RNScreens
-  - ExpoStatusBar (58.0.6):
-    - ExpoModulesCore
   - fast_float (8.0.0):
     - ReactNativeDependencies
   - FBLazyVector (0.88.2):
@@ -1983,15 +1974,11 @@ DEPENDENCIES:
   - "ExpoDomWebView (from `../node_modules/@expo/dom-webview/ios`)"
   - ExpoFileSystem (from `../node_modules/expo-file-system/ios`)
   - ExpoFont (from `../node_modules/expo-font/ios`)
-  - ExpoGlassEffect (from `../node_modules/expo-glass-effect/ios`)
   - ExpoKeepAwake (from `../node_modules/expo-keep-awake/ios`)
-  - ExpoLinking (from `../node_modules/expo-linking/ios`)
   - "ExpoLogBox (from `../node_modules/@expo/log-box`)"
   - ExpoModulesCore (from `../node_modules/expo-modules-core`)
   - ExpoModulesJSI (from `../node_modules/expo-modules-jsi/apple`)
   - ExpoModulesWorklets (from `../node_modules/expo-modules-core`)
-  - ExpoRouter (from `../node_modules/expo-router/ios`)
-  - ExpoStatusBar (from `../node_modules/expo-status-bar/ios`)
   - fast_float (from `build/rndeps-facades/fast_float`)
   - FBLazyVector (from `build/rncore-facades/FBLazyVector`)
   - fmt (from `build/rndeps-facades/fmt`)
@@ -2098,12 +2085,8 @@ EXTERNAL SOURCES:
     :path: "../node_modules/expo-file-system/ios"
   ExpoFont:
     :path: "../node_modules/expo-font/ios"
-  ExpoGlassEffect:
-    :path: "../node_modules/expo-glass-effect/ios"
   ExpoKeepAwake:
     :path: "../node_modules/expo-keep-awake/ios"
-  ExpoLinking:
-    :path: "../node_modules/expo-linking/ios"
   ExpoLogBox:
     :path: "../node_modules/@expo/log-box"
   ExpoModulesCore:
@@ -2112,10 +2095,6 @@ EXTERNAL SOURCES:
     :path: "../node_modules/expo-modules-jsi/apple"
   ExpoModulesWorklets:
     :path: "../node_modules/expo-modules-core"
-  ExpoRouter:
-    :path: "../node_modules/expo-router/ios"
-  ExpoStatusBar:
-    :path: "../node_modules/expo-status-bar/ios"
   fast_float:
     :path: build/rndeps-facades/fast_float
   FBLazyVector:
@@ -2301,15 +2280,11 @@ SPEC CHECKSUMS:
   ExpoDomWebView: 0d5f78af2d77c988ed5032ec33c0729d3f27936d
   ExpoFileSystem: ae3f8eaa570dccebb40df32109f3e5c5face57e0
   ExpoFont: 5471ff1ce8e24deb7bb1061a535e6661688e2dbd
-  ExpoGlassEffect: 735fc8baba4992741978a9125ce31ae50b8f7e12
   ExpoKeepAwake: e1a0e96d021c062c2f454c9d5b2a7c7bf8459279
-  ExpoLinking: bf472429df2c3373aa74c62118606e1621808089
   ExpoLogBox: f4c7c866685e03c8cfe7da4eaa165980485e32da
   ExpoModulesCore: 976b2015fac2d9284f06033fec1685a656c64477
   ExpoModulesJSI: d0d31882f40bee81c09546fe1760602b2a058069
   ExpoModulesWorklets: 0fb69e0b7f7c14ab79573331467c1b03d9e21ae3
-  ExpoRouter: 63a58d436b1de64030f3f050755a9d035481f288
-  ExpoStatusBar: b1b7248ae517288dae338fb111f1b5086158dad3
   fast_float: 908e5ee35999f3d91af4b962ac951acac591866c
   FBLazyVector: 8fb67f54a7f44e7b58e619766fecab61826aae48
   fmt: c7776a2a4b1d7ce88b809a1e4d1f7add0f2369df
