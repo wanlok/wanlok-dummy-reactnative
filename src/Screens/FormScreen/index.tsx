@@ -1,0 +1,24 @@
+import React, { useState } from 'react';
+import { StyleSheet, View } from 'react-native';
+import { MyTextField } from '../../Component/MyTextField';
+
+const styles = StyleSheet.create({
+  container: {
+    flex: 1,
+    padding: 24,
+  },
+});
+
+export const FormScreen = () => {
+  const [amount, setAmount] = useState('');
+  return (
+    <View style={styles.container}>
+      <MyTextField
+        title="Amount"
+        value={amount}
+        setValue={setAmount}
+        isError={false}
+      />
+    </View>
+  );
+};

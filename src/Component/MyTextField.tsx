@@ -1,44 +1,49 @@
-import {FC} from 'react';
-import {Dimensions, StyleSheet, Text, TextInput, View} from 'react-native';
-
-const fontSize = 16;
-const paddingSize = 16;
+import { FC } from 'react';
+import { StyleSheet, Text, TextInput, View } from 'react-native';
 
 const styles = StyleSheet.create({
   container: {
-    width: '100%',
-    paddingLeft: paddingSize,
-    paddingRight: paddingSize,
+    flex: 1,
   },
   title: {
-    fontSize: fontSize,
+    fontSize: 16,
+    fontWeight: 'bold',
     marginBottom: 8,
   },
   textInputContainer: {
+    backgroundColor: 'white',
     borderColor: 'black',
     borderWidth: 1,
     flexDirection: 'row',
     alignItems: 'center',
   },
   errorTextInputContainer: {
+    backgroundColor: 'white',
     borderColor: 'red',
     borderWidth: 1,
     flexDirection: 'row',
     alignItems: 'center',
   },
   textInputText: {
-    fontSize: fontSize,
+    fontSize: 16,
+    fontWeight: 'bold',
     textAlign: 'right',
     width: 32,
+    alignSelf: 'flex-start',
+    paddingTop: 16,
+    paddingBottom: 16,
   },
   textInput: {
-    fontSize: fontSize,
-    paddingLeft: paddingSize,
-    paddingRight: paddingSize,
+    flex: 1,
+    fontSize: 16,
+    paddingTop: 16,
+    paddingBottom: 16,
+    paddingLeft: 8,
+    paddingRight: 16,
   },
   errorText: {
     color: 'red',
-    fontSize: fontSize,
+    fontSize: 16,
     marginTop: 8,
   },
 });
@@ -47,32 +52,31 @@ export const MyTextField: FC<{
   title: string;
   value: string;
   setValue: (text: string) => void;
-  marginTop?: number;
-}> = ({title, value, setValue, marginTop}) => {
-  const {width} = Dimensions.get('window');
+  isError?: boolean;
+}> = ({ title, value, setValue, isError = false }) => {
   return (
     <View
       style={{
         ...styles.container,
-        marginTop: marginTop !== null ? marginTop : 0,
-      }}>
+      }}
+    >
       <Text style={styles.title}>{title}</Text>
-      <View style={styles.errorTextInputContainer}>
+      <View
+        style={
+          isError ? styles.errorTextInputContainer : styles.textInputContainer
+        }
+      >
         <Text style={styles.textInputText}>$</Text>
         <TextInput
           value={value}
           onChangeText={setValue}
+          multiline
           style={{
             ...styles.textInput,
-            width:
-              width -
-              styles.textInputText.width -
-              styles.container.paddingLeft -
-              styles.container.paddingRight,
           }}
         />
       </View>
-      <Text style={styles.errorText}>Error</Text>
+      {isError && <Text style={styles.errorText}>Error</Text>}
     </View>
   );
 };
