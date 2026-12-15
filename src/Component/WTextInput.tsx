@@ -2,9 +2,7 @@ import { FC } from 'react';
 import { StyleSheet, Text, TextInput, View } from 'react-native';
 
 const styles = StyleSheet.create({
-  container: {
-    flex: 1,
-  },
+  container: {},
   title: {
     fontSize: 16,
     fontWeight: 'bold',
@@ -48,7 +46,7 @@ const styles = StyleSheet.create({
   },
 });
 
-export const MyTextField: FC<{
+export const WTextInput: FC<{
   title: string;
   value: string;
   setValue: (text: string) => void;
