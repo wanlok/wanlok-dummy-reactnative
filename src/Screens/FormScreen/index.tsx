@@ -16,6 +16,7 @@ export const FormScreen = () => {
     <View style={styles.container}>
       <WTextInput
         title="Amount"
+        symbol="$"
         value={amount}
         setValue={setAmount}
         isError={false}

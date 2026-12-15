@@ -16,7 +16,7 @@ React Native app named `Dummy`, using Expo modules.
 │   │   └── SettingsScreen/   Settings tab
 │   ├── Component/            Shared components
 │   │   ├── Divider.tsx       Used by LandingScreen
-│   │   ├── WTextInput.tsx    Text field with a "$" prefix, used by FormScreen
+│   │   ├── WTextInput.tsx    Text field with a symbol prefix, used by FormScreen
 │   │   └── WButton.tsx       Unused, kept for later test components
 │   └── Utils/
 │       └── Colors.ts         Colours used by WButton

@@ -10,23 +10,19 @@ const styles = StyleSheet.create({
   },
   textInputContainer: {
     backgroundColor: 'white',
-    borderColor: 'black',
+    borderColor: '#CCCCCC',
     borderWidth: 1,
     flexDirection: 'row',
     alignItems: 'center',
+    paddingLeft: 16,
+    paddingRight: 16,
   },
   errorTextInputContainer: {
-    backgroundColor: 'white',
     borderColor: 'red',
-    borderWidth: 1,
-    flexDirection: 'row',
-    alignItems: 'center',
   },
-  textInputText: {
+  symbol: {
     fontSize: 16,
     fontWeight: 'bold',
-    textAlign: 'right',
-    width: 32,
     alignSelf: 'flex-start',
     paddingTop: 16,
     paddingBottom: 16,
@@ -37,7 +33,6 @@ const styles = StyleSheet.create({
     paddingTop: 16,
     paddingBottom: 16,
     paddingLeft: 8,
-    paddingRight: 16,
   },
   errorText: {
     color: 'red',
@@ -48,10 +43,11 @@ const styles = StyleSheet.create({
 
 export const WTextInput: FC<{
   title: string;
+  symbol?: string;
   value: string;
   setValue: (text: string) => void;
   isError?: boolean;
-}> = ({ title, value, setValue, isError = false }) => {
+}> = ({ title, symbol, value, setValue, isError = false }) => {
   return (
     <View
       style={{
@@ -60,11 +56,12 @@ export const WTextInput: FC<{
     >
       <Text style={styles.title}>{title}</Text>
       <View
-        style={
-          isError ? styles.errorTextInputContainer : styles.textInputContainer
-        }
+        style={[
+          styles.textInputContainer,
+          isError && styles.errorTextInputContainer,
+        ]}
       >
-        <Text style={styles.textInputText}>$</Text>
+        {!!symbol && <Text style={styles.symbol}>{symbol}</Text>}
         <TextInput
           value={value}
           onChangeText={setValue}
