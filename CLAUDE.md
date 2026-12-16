@@ -10,13 +10,15 @@ React Native app named `Dummy`, using Expo modules.
 │   ├── App.tsx               Root component
 │   ├── AppStack.tsx          Navigation: bottom tabs, stack, route types
 │   ├── Screens/              One folder per screen, each with index.tsx
-│   │   ├── FormScreen/       Form with a WTextInput, opened from the Landing menu
+│   │   ├── FormScreen/       Form with test fields, opened from the Landing menu
 │   │   ├── LandingScreen/    Menu list, first screen of the Test tab
 │   │   ├── LoanListScreen/   Loan list with hard-coded data
 │   │   └── SettingsScreen/   Settings tab
 │   ├── Component/            Shared components
 │   │   ├── Divider.tsx       Used by LandingScreen
 │   │   ├── WTextInput.tsx    Text field with a symbol prefix, used by FormScreen
+│   │   ├── WSelect.tsx       Native picker from @expo/ui, used by FormScreen
+│   │   ├── WSelectControl*   The picker itself; .ios.tsx is the SwiftUI version
 │   │   └── WButton.tsx       Unused, kept for later test components
 │   └── Utils/
 │       └── Colors.ts         Colours used by WButton

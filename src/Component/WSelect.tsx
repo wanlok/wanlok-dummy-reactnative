@@ -1,0 +1,39 @@
+import { FC } from 'react';
+import { Platform, StyleSheet, Text, View } from 'react-native';
+import { WSelectControl } from './WSelectControl';
+
+const styles = StyleSheet.create({
+  title: {
+    fontSize: 16,
+    fontWeight: 'bold',
+    marginBottom: 8,
+  },
+  pickerContainer: {
+    backgroundColor: 'white',
+    borderColor: '#CCCCCC',
+    borderWidth: 1,
+    alignItems: 'flex-start',
+    padding: Platform.OS === 'ios' ? 16 : 8,
+  },
+});
+
+export const WSelect: FC<{
+  title: string;
+  options: { label: string; value: string }[];
+  value: string;
+  onChange: (value: string) => void;
+}> = ({ title, options, value, onChange }) => {
+  return (
+    <View>
+      <Text style={styles.title}>{title}</Text>
+      <View style={styles.pickerContainer}>
+        <WSelectControl
+          title={title}
+          options={options}
+          value={value}
+          onChange={onChange}
+        />
+      </View>
+    </View>
+  );
+};

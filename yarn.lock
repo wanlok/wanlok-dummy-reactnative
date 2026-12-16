@@ -1724,6 +1724,13 @@
   resolved "https://registry.yarnpkg.com/@expo/sudo-prompt/-/sudo-prompt-9.3.2.tgz#0fd2813402a42988e49145cab220e25bea74b308"
   integrity sha512-HHQigo3rQWKMDzYDLkubN5WQOYXJJE2eNqIQC2axC2iO3mHdwnIR7FgZVvHWtBwAdzBgAP0ECp8KqS8TiMKvgw==
 
+"@expo/ui@58.1.2":
+  version "58.1.2"
+  resolved "https://registry.yarnpkg.com/@expo/ui/-/ui-58.1.2.tgz#d0b6cde0a4257e07504713be2e2cfa6b83e6a1a6"
+  integrity sha512-NVtopj3sn39QH9DudfdEw2EZ+jXcl1az+Zn05W8VfZAWJdAbpVy7FWmR9kRvClM99XTcD14ag0kteI75LgvfnA==
+  dependencies:
+    sf-symbols-typescript "^2.1.0"
+
 "@expo/ws-tunnel@^2.1.2":
   version "2.1.2"
   resolved "https://registry.yarnpkg.com/@expo/ws-tunnel/-/ws-tunnel-2.1.2.tgz#ce53317dd305157ac8561824aa4044c00ca1440d"
