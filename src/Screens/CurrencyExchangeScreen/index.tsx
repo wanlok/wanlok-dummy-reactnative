@@ -3,10 +3,9 @@ import { StyleSheet, View } from 'react-native';
 import { WSelect } from '../../Component/WSelect';
 import { WTextInput } from '../../Component/WTextInput';
 
-const accounts = [
-  { label: 'Savings', value: 'savings' },
-  { label: 'Cheque', value: 'cheque' },
-  { label: 'Offset', value: 'offset' },
+const currencies = [
+  { label: 'HKD', value: 'HKD' },
+  { label: 'AUD', value: 'AUD' },
 ];
 
 const styles = StyleSheet.create({
@@ -17,9 +16,10 @@ const styles = StyleSheet.create({
   },
 });
 
-export const FormScreen = () => {
+export const CurrencyExchangeScreen = () => {
   const [amount, setAmount] = useState('');
-  const [account, setAccount] = useState(accounts[0].value);
+  const [from, setFrom] = useState(currencies[0].value);
+  const [to, setTo] = useState(currencies[1].value);
   return (
     <View style={styles.container}>
       <WTextInput
@@ -30,11 +30,12 @@ export const FormScreen = () => {
         isError={false}
       />
       <WSelect
-        title="Account"
-        options={accounts}
-        value={account}
-        onChange={setAccount}
+        title="From"
+        options={currencies}
+        value={from}
+        onChange={setFrom}
       />
+      <WSelect title="To" options={currencies} value={to} onChange={setTo} />
     </View>
   );
 };

@@ -2,7 +2,7 @@ import {Platform} from 'react-native';
 import {NavigationContainer} from '@react-navigation/native';
 import {createNativeBottomTabNavigator} from '@react-navigation/bottom-tabs/unstable';
 import {createNativeStackNavigator} from '@react-navigation/native-stack';
-import {FormScreen} from './Screens/FormScreen';
+import {CurrencyExchangeScreen} from './Screens/CurrencyExchangeScreen';
 import {LandingScreen} from './Screens/LandingScreen';
 import {LoanListScreen} from './Screens/LoanListScreen';
 import {SettingsScreen} from './Screens/SettingsScreen';
@@ -16,15 +16,15 @@ export const screens: {
     screen: 'LoanList',
   },
   {
-    name: 'Form',
-    screen: 'Form',
+    name: 'Currency Exchange',
+    screen: 'CurrencyExchange',
   },
 ];
 
 export type AuthenticatedRootStackParamList = {
   Landing: undefined;
   LoanList: undefined;
-  Form: undefined;
+  CurrencyExchange: undefined;
 };
 
 const AuthenticatedStack = () => {
@@ -33,7 +33,10 @@ const AuthenticatedStack = () => {
     <Stack.Navigator initialRouteName="Landing">
       <Stack.Screen name="Landing" component={LandingScreen} />
       <Stack.Screen name="LoanList" component={LoanListScreen} />
-      <Stack.Screen name="Form" component={FormScreen} />
+      <Stack.Screen
+        name="CurrencyExchange"
+        component={CurrencyExchangeScreen}
+      />
     </Stack.Navigator>
   );
 };

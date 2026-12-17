@@ -10,14 +10,14 @@ React Native app named `Dummy`, using Expo modules.
 │   ├── App.tsx               Root component
 │   ├── AppStack.tsx          Navigation: bottom tabs, stack, route types
 │   ├── Screens/              One folder per screen, each with index.tsx
-│   │   ├── FormScreen/       Form with test fields, opened from the Landing menu
+│   │   ├── CurrencyExchangeScreen/   Currency exchange form (amount, from, to), opened from the Landing menu
 │   │   ├── LandingScreen/    Menu list, first screen of the Test tab
 │   │   ├── LoanListScreen/   Loan list with hard-coded data
 │   │   └── SettingsScreen/   Settings tab
 │   ├── Component/            Shared components
 │   │   ├── Divider.tsx       Used by LandingScreen
-│   │   ├── WTextInput.tsx    Text field with a symbol prefix, used by FormScreen
-│   │   ├── WSelect.tsx       Native picker from @expo/ui, used by FormScreen
+│   │   ├── WTextInput.tsx    Text field with a symbol prefix, used by CurrencyExchangeScreen
+│   │   ├── WSelect.tsx       Native picker from @expo/ui, used by CurrencyExchangeScreen
 │   │   ├── WSelectControl.ios.tsx / .android.tsx   The picker itself (SwiftUI / Compose)
 │   │   ├── WSelectControlProps.ts   Props shared by both pickers
 │   │   └── WButton.tsx       Unused, kept for later test components
