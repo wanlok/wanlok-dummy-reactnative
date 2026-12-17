@@ -12,8 +12,8 @@ const styles = StyleSheet.create({
     backgroundColor: 'white',
     borderColor: '#CCCCCC',
     borderWidth: 1,
-    alignItems: 'flex-start',
-    padding: Platform.OS === 'ios' ? 16 : 8,
+    alignItems: Platform.OS === 'ios' ? 'flex-start' : 'stretch',
+    padding: Platform.OS === 'ios' ? 16 : 0,
   },
 });
 

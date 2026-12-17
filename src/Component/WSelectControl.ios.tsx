@@ -16,7 +16,7 @@ import {
   tint,
 } from '@expo/ui/swift-ui/modifiers';
 import { FC } from 'react';
-import { WSelectControlProps } from './WSelectControl';
+import { WSelectControlProps } from './WSelectControlProps';
 
 export const WSelectControl: FC<WSelectControlProps> = ({
   title,

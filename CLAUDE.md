@@ -18,7 +18,8 @@ React Native app named `Dummy`, using Expo modules.
 │   │   ├── Divider.tsx       Used by LandingScreen
 │   │   ├── WTextInput.tsx    Text field with a symbol prefix, used by FormScreen
 │   │   ├── WSelect.tsx       Native picker from @expo/ui, used by FormScreen
-│   │   ├── WSelectControl*   The picker itself; .ios.tsx is the SwiftUI version
+│   │   ├── WSelectControl.ios.tsx / .android.tsx   The picker itself (SwiftUI / Compose)
+│   │   ├── WSelectControlProps.ts   Props shared by both pickers
 │   │   └── WButton.tsx       Unused, kept for later test components
 │   └── Utils/
 │       └── Colors.ts         Colours used by WButton
