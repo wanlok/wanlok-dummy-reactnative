@@ -20,9 +20,10 @@ React Native app named `Dummy`, using Expo modules.
 │   │   ├── WSelect.tsx       Native picker from @expo/ui, used by CurrencyExchangeScreen
 │   │   ├── WSelectControl.ios.tsx / .android.tsx   The picker itself (SwiftUI / Compose)
 │   │   ├── WSelectControlProps.ts   Props shared by both pickers
-│   │   └── WButton.tsx       Unused, kept for later test components
+│   │   ├── WPressable.tsx    Pressable with Android ripple and iOS pressed colour, used by LandingScreen and WButton
+│   │   └── WButton.tsx       Button built on WPressable, used by CurrencyExchangeScreen
 │   └── Utils/
-│       └── Colors.ts         Colours used by WButton
+│       └── Colors.ts         The colour palette, used everywhere
 ├── __tests__/
 │   └── App.test.tsx          Render test for App
 ├── android/

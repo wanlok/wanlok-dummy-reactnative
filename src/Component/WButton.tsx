@@ -1,11 +1,6 @@
-import {
-  ActivityIndicator,
-  Pressable,
-  StyleProp,
-  Text,
-  ViewStyle,
-} from 'react-native';
+import {ActivityIndicator, StyleProp, Text, ViewStyle} from 'react-native';
 import {Colors} from '../Utils/Colors';
+import {WPressable} from './WPressable';
 
 export const WButton = ({
   title,
@@ -19,14 +14,12 @@ export const WButton = ({
   style?: StyleProp<ViewStyle>;
 }) => {
   return (
-    <Pressable
-      android_ripple={{
-        color: Colors.darkGrey,
-      }}
-      style={({pressed}) => [
+    <WPressable
+      backgroundColor={Colors.grey}
+      pressedColor={Colors.darkGrey}
+      style={[
         {
           flexDirection: 'row',
-          backgroundColor: pressed ? Colors.darkGrey : Colors.grey,
           padding: 16,
         },
         style,
@@ -40,6 +33,6 @@ export const WButton = ({
         {title}
       </Text>
       {loading && <ActivityIndicator size="small" style={{marginLeft: 8}} />}
-    </Pressable>
+    </WPressable>
   );
 };

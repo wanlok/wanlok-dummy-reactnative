@@ -1,9 +1,9 @@
-import {FlatList, Pressable, Text, View} from 'react-native';
+import {FlatList, Text, View} from 'react-native';
 import {NativeStackNavigationProp} from '@react-navigation/native-stack';
 import React from 'react';
 import {AuthenticatedRootStackParamList, screens} from '../../AppStack';
 import {Divider} from '../../Component/Divider';
-import {Colors} from '../../Utils/Colors';
+import {WPressable} from '../../Component/WPressable';
 
 export const LandingScreen = ({
   navigation,
@@ -14,13 +14,9 @@ export const LandingScreen = ({
     <FlatList
       data={screens}
       renderItem={({item, index}) => (
-        <Pressable
-          android_ripple={{color: Colors.darkGrey}}
+        <WPressable
           onPress={() => {
             navigation.navigate(item.screen);
-          }}
-          style={{
-            backgroundColor: Colors.white,
           }}>
           {index > 0 && <Divider />}
           <View
@@ -34,7 +30,7 @@ export const LandingScreen = ({
               {item.name}
             </Text>
           </View>
-        </Pressable>
+        </WPressable>
       )}
       keyExtractor={(_, index) => `navigationItem${index}`}
     />
