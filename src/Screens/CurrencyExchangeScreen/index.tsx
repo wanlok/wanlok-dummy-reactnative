@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { StyleSheet, View } from 'react-native';
+import { ScrollView, StyleSheet } from 'react-native';
 import { WSelect } from '../../Component/WSelect';
 import { WTextInput } from '../../Component/WTextInput';
 
@@ -10,7 +10,6 @@ const currencies = [
 
 const styles = StyleSheet.create({
   container: {
-    flex: 1,
     gap: 16,
     padding: 24,
   },
@@ -21,7 +20,7 @@ export const CurrencyExchangeScreen = () => {
   const [from, setFrom] = useState(currencies[0].value);
   const [to, setTo] = useState(currencies[1].value);
   return (
-    <View style={styles.container}>
+    <ScrollView contentContainerStyle={styles.container}>
       <WTextInput
         title="Amount"
         symbol="$"
@@ -36,6 +35,13 @@ export const CurrencyExchangeScreen = () => {
         onChange={setFrom}
       />
       <WSelect title="To" options={currencies} value={to} onChange={setTo} />
-    </View>
+      <WTextInput
+        title="Amount"
+        symbol="$"
+        value={amount}
+        setValue={setAmount}
+        isError={false}
+      />
+    </ScrollView>
   );
 };

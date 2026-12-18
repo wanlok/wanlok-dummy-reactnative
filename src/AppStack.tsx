@@ -36,6 +36,7 @@ const AuthenticatedStack = () => {
       <Stack.Screen
         name="CurrencyExchange"
         component={CurrencyExchangeScreen}
+        options={{title: 'Currency Exchange'}}
       />
     </Stack.Navigator>
   );
