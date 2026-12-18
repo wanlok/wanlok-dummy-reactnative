@@ -13,12 +13,11 @@ export const LandingScreen = ({
   return (
     <FlatList
       data={screens}
-      renderItem={({item, index}) => (
+      renderItem={({item}) => (
         <WPressable
           onPress={() => {
             navigation.navigate(item.screen);
           }}>
-          {index > 0 && <Divider />}
           <View
             style={{
               padding: 16,
@@ -32,6 +31,7 @@ export const LandingScreen = ({
           </View>
         </WPressable>
       )}
+      ItemSeparatorComponent={Divider}
       keyExtractor={(_, index) => `navigationItem${index}`}
     />
   );
