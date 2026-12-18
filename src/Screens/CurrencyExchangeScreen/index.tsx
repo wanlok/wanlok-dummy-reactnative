@@ -31,7 +31,7 @@ export const CurrencyExchangeScreen = () => {
   const [from, setFrom] = useState(currencies[0].value);
   const [to, setTo] = useState(currencies[1].value);
   return (
-    <SafeAreaView style={styles.container} edges={{bottom: true}}>
+    <SafeAreaView style={styles.container} edges={{ bottom: true }}>
       <ScrollView contentContainerStyle={styles.scrollViewContainer}>
         <WTextInput
           title="Amount"
@@ -56,7 +56,12 @@ export const CurrencyExchangeScreen = () => {
         />
       </ScrollView>
       <View style={styles.footer}>
-        <WButton title="Convert" onClick={() => {}} style={styles.button} />
+        <WButton
+          title="Convert"
+          onClick={() => {}}
+          style={styles.button}
+          loading={true}
+        />
       </View>
     </SafeAreaView>
   );

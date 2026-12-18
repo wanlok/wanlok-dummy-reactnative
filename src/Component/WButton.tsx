@@ -17,6 +17,7 @@ export const WButton = ({
     <WPressable
       backgroundColor={Colors.grey}
       pressedColor={Colors.darkGrey}
+      disabled={loading}
       style={[
         {
           flexDirection: 'row',
@@ -25,14 +26,17 @@ export const WButton = ({
         style,
       ]}
       onPress={onClick}>
-      <Text
-        style={{
-          color: Colors.black,
-          fontSize: 16,
-        }}>
-        {title}
-      </Text>
-      {loading && <ActivityIndicator size="small" style={{marginLeft: 8}} />}
+      {loading ? (
+        <ActivityIndicator size="small" color={Colors.black} />
+      ) : (
+        <Text
+          style={{
+            color: Colors.black,
+            fontSize: 16,
+          }}>
+          {title}
+        </Text>
+      )}
     </WPressable>
   );
 };

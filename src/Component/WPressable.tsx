@@ -8,9 +8,11 @@ export const WPressable = ({
   style,
   backgroundColor = Colors.white,
   pressedColor = Colors.lightGrey,
+  disabled = false,
 }: {
   children: ReactNode;
   onPress: () => void;
+  disabled?: boolean;
   style?: StyleProp<ViewStyle>;
   backgroundColor?: string;
   pressedColor?: string;
@@ -27,6 +29,7 @@ export const WPressable = ({
         },
         style,
       ]}
+      disabled={disabled}
       onPress={onPress}>
       {children}
     </Pressable>
