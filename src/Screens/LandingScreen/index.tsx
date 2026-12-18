@@ -3,6 +3,7 @@ import {NativeStackNavigationProp} from '@react-navigation/native-stack';
 import React from 'react';
 import {AuthenticatedRootStackParamList, screens} from '../../AppStack';
 import {Divider} from '../../Component/Divider';
+import {Colors} from '../../Utils/Colors';
 
 export const LandingScreen = ({
   navigation,
@@ -14,12 +15,12 @@ export const LandingScreen = ({
       data={screens}
       renderItem={({item, index}) => (
         <Pressable
-          android_ripple={{color: 'blue'}}
+          android_ripple={{color: Colors.darkGrey}}
           onPress={() => {
             navigation.navigate(item.screen);
           }}
           style={{
-            backgroundColor: 'white',
+            backgroundColor: Colors.white,
           }}>
           {index > 0 && <Divider />}
           <View

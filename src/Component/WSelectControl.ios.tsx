@@ -16,6 +16,7 @@ import {
   tint,
 } from '@expo/ui/swift-ui/modifiers';
 import { FC } from 'react';
+import { Colors } from '../Utils/Colors';
 import { WSelectControlProps } from './WSelectControlProps';
 
 export const WSelectControl: FC<WSelectControlProps> = ({
@@ -28,7 +29,7 @@ export const WSelectControl: FC<WSelectControlProps> = ({
   return (
     <Host matchContents={{ vertical: true }} style={{ width: '100%' }}>
       <Menu
-        modifiers={[tint('black')]}
+        modifiers={[tint(Colors.black)]}
         label={
           <HStack modifiers={[contentShape(shapes.rectangle())]}>
             <Text modifiers={[font({ size: 16 })]}>

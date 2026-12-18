@@ -1,4 +1,5 @@
 import {FlatList, StyleSheet, Text, View} from 'react-native';
+import {Colors} from '../../Utils/Colors';
 
 const data = [
   {
@@ -69,7 +70,7 @@ const data = [
 const styles = StyleSheet.create({
   container: {
     padding: 16,
-    backgroundColor: '#FFFFFF',
+    backgroundColor: Colors.white,
   },
   containerSpacing: {
     marginTop: 8,
@@ -83,7 +84,7 @@ const styles = StyleSheet.create({
     justifyContent: 'center',
     flexDirection: 'row',
     padding: 16,
-    backgroundColor: '#EEEEEE',
+    backgroundColor: Colors.lightGrey,
   },
   address: {
     marginTop: 4,
@@ -93,10 +94,10 @@ const styles = StyleSheet.create({
   },
   spaces: {
     width: 2,
-    backgroundColor: '#FFFFFF',
+    backgroundColor: Colors.white,
   },
   text: {
-    color: '#000000',
+    color: Colors.black,
   },
   smaller: {
     fontSize: 14,

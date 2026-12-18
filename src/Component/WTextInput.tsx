@@ -1,5 +1,6 @@
 import { FC } from 'react';
 import { StyleSheet, Text, TextInput, View } from 'react-native';
+import { Colors } from '../Utils/Colors';
 
 const styles = StyleSheet.create({
   container: {},
@@ -9,8 +10,8 @@ const styles = StyleSheet.create({
     marginBottom: 8,
   },
   textInputContainer: {
-    backgroundColor: 'white',
-    borderColor: '#CCCCCC',
+    backgroundColor: Colors.white,
+    borderColor: Colors.darkGrey,
     borderWidth: 1,
     flexDirection: 'row',
     alignItems: 'center',
@@ -18,7 +19,7 @@ const styles = StyleSheet.create({
     paddingRight: 16,
   },
   errorTextInputContainer: {
-    borderColor: 'red',
+    borderColor: Colors.red,
   },
   symbol: {
     fontSize: 16,
@@ -35,7 +36,7 @@ const styles = StyleSheet.create({
     paddingLeft: 8,
   },
   errorText: {
-    color: 'red',
+    color: Colors.red,
     fontSize: 16,
     marginTop: 8,
   },

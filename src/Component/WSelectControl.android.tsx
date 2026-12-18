@@ -14,6 +14,7 @@ import {
   onVisibilityChanged,
 } from '@expo/ui/jetpack-compose/modifiers';
 import { FC, useEffect, useRef, useState } from 'react';
+import { Colors } from '../Utils/Colors';
 import { WSelectControlProps } from './WSelectControlProps';
 
 export const WSelectControl: FC<WSelectControlProps> = ({
@@ -46,10 +47,10 @@ export const WSelectControl: FC<WSelectControlProps> = ({
           readOnly
           textStyle={{ fontSize: 16 }}
           colors={{
-            focusedContainerColor: 'transparent',
-            unfocusedContainerColor: 'transparent',
-            focusedIndicatorColor: 'transparent',
-            unfocusedIndicatorColor: 'transparent',
+            focusedContainerColor: Colors.transparent,
+            unfocusedContainerColor: Colors.transparent,
+            focusedIndicatorColor: Colors.transparent,
+            unfocusedIndicatorColor: Colors.transparent,
           }}
           modifiers={[
             fillMaxWidth(),

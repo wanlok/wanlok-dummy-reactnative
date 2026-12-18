@@ -40,6 +40,13 @@ React Native app named `Dummy`, using Expo modules.
 Config files at the root: `babel.config.js`, `metro.config.js`, `jest.config.js`,
 `tsconfig.json`, `.eslintrc.js`, `.prettierrc.js`.
 
+## Rules
+
+- **Colours:** define every colour in `src/Utils/Colors.ts` as a 6-character
+  uppercase hex, e.g. `#EEEEEE`, and use it from there (`Colors.white`). No
+  hard-coded colours in components, and no named colours or `rgb()` in them. The
+  one entry that isn't a hex is `transparent`, which is the string `'transparent'`.
+
 ## Adding a screen
 
 1. Create `src/Screens/<Name>Screen/index.tsx`, exporting `<Name>Screen`.

@@ -1,5 +1,6 @@
 import { FC } from 'react';
 import { Platform, StyleSheet, Text, View } from 'react-native';
+import { Colors } from '../Utils/Colors';
 import { WSelectControl } from './WSelectControl';
 
 const styles = StyleSheet.create({
@@ -9,8 +10,8 @@ const styles = StyleSheet.create({
     marginBottom: 8,
   },
   pickerContainer: {
-    backgroundColor: 'white',
-    borderColor: '#CCCCCC',
+    backgroundColor: Colors.white,
+    borderColor: Colors.darkGrey,
     borderWidth: 1,
     alignItems: Platform.OS === 'ios' ? 'flex-start' : 'stretch',
     padding: Platform.OS === 'ios' ? 16 : 0,

@@ -1,7 +1,9 @@
 export const Colors = {
-  button: {
-    background: '#DDDDDD',
-    text: '#000000',
-    ripple: '#CCCCCC',
-  },
+  black: '#000000',
+  darkGrey: '#CCCCCC',
+  grey: '#DDDDDD',
+  lightGrey: '#EEEEEE',
+  red: '#FF0000',
+  transparent: 'transparent',
+  white: '#FFFFFF',
 };

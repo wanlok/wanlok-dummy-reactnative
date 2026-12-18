@@ -21,12 +21,12 @@ export const WButton = ({
   return (
     <Pressable
       android_ripple={{
-        color: Colors.button.ripple,
+        color: Colors.darkGrey,
       }}
-      style={[
+      style={({pressed}) => [
         {
           flexDirection: 'row',
-          backgroundColor: Colors.button.background,
+          backgroundColor: pressed ? Colors.darkGrey : Colors.grey,
           padding: 16,
         },
         style,
@@ -34,7 +34,7 @@ export const WButton = ({
       onPress={onClick}>
       <Text
         style={{
-          color: Colors.button.text,
+          color: Colors.black,
           fontSize: 16,
         }}>
         {title}
