@@ -49,3 +49,16 @@ Config files at the root: `babel.config.js`, `metro.config.js`, `jest.config.js`
 
 A bottom tab needs an icon for each platform: an SF Symbol on iOS and a drawable
 on Android.
+
+## Temporary workarounds
+
+Remove these when the upstream issue is fixed.
+
+- **Bottom button above the native tab bar** (`CurrencyExchangeScreen`): the native
+  tab bar draws over the screen and reports no height or inset, so a footer pinned
+  to the bottom ends up behind it. The screen's root is `SafeAreaView` from
+  `react-native-screens/experimental` (`edges={{bottom: true}}`), whose bottom inset
+  includes the tab bar. The module is experimental and may change in any release,
+  so re-check after upgrading `react-native-screens`. Upstream issue:
+  https://github.com/software-mansion/react-native-screens/issues/3627. Once it is
+  fixed, replace the experimental `SafeAreaView` with the official API.
