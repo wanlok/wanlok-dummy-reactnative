@@ -1,9 +1,12 @@
 import React, { useState } from 'react';
-import { ScrollView, StyleSheet, View } from 'react-native';
+import { StyleSheet, Text, View } from 'react-native';
 import { SafeAreaView } from 'react-native-screens/experimental';
+import { Divider } from '../../Component/Divider';
 import { WButton } from '../../Component/WButton';
+import { WScrollView } from '../../Component/WScrollView';
 import { WSelect } from '../../Component/WSelect';
 import { WTextInput } from '../../Component/WTextInput';
+import { Colors } from '../../Utils/Colors';
 
 const currencies = [
   { label: 'HKD', value: 'HKD' },
@@ -32,7 +35,11 @@ export const CurrencyExchangeScreen = () => {
   const [to, setTo] = useState(currencies[1].value);
   return (
     <SafeAreaView style={styles.container} edges={{ bottom: true }}>
-      <ScrollView contentContainerStyle={styles.scrollViewContainer}>
+      <View style={{ backgroundColor: Colors.white, padding: 24 }}>
+        <Text style={{ fontSize: 64, textAlign: 'center' }}>$0.00</Text>
+      </View>
+      <Divider />
+      <WScrollView contentContainerStyle={styles.scrollViewContainer}>
         <WTextInput
           title="Amount"
           symbol="$"
@@ -54,7 +61,21 @@ export const CurrencyExchangeScreen = () => {
           setValue={setAmount}
           isError={false}
         />
-      </ScrollView>
+        <WTextInput
+          title="Amount"
+          symbol="$"
+          value={amount}
+          setValue={setAmount}
+          isError={false}
+        />
+        <WTextInput
+          title="Amount"
+          symbol="$"
+          value={amount}
+          setValue={setAmount}
+          isError={false}
+        />
+      </WScrollView>
       <View style={styles.footer}>
         <WButton
           title="Convert"

@@ -1,5 +1,12 @@
-import { FC } from 'react';
-import { StyleSheet, Text, TextInput, View } from 'react-native';
+import { FC, useContext, useRef } from 'react';
+import {
+  HostInstance,
+  StyleSheet,
+  Text,
+  TextInput,
+  View,
+} from 'react-native';
+import { FieldFocusContext } from '../Context/FieldFocusContext';
 import { Colors } from '../Utils/Colors';
 
 const styles = StyleSheet.create({
@@ -49,8 +56,11 @@ export const WTextInput: FC<{
   setValue: (text: string) => void;
   isError?: boolean;
 }> = ({ title, symbol, value, setValue, isError = false }) => {
+  const containerRef = useRef<HostInstance>(null);
+  const onFieldFocus = useContext(FieldFocusContext);
   return (
     <View
+      ref={containerRef}
       style={{
         ...styles.container,
       }}
@@ -66,6 +76,11 @@ export const WTextInput: FC<{
         <TextInput
           value={value}
           onChangeText={setValue}
+          onFocus={() => {
+            if (containerRef.current) {
+              onFieldFocus(containerRef.current);
+            }
+          }}
           multiline
           style={{
             ...styles.textInput,

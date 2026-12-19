@@ -16,14 +16,18 @@ React Native app named `Dummy`, using Expo modules.
 │   │   └── SettingsScreen/   Settings tab
 │   ├── Component/            Shared components
 │   │   ├── Divider.tsx       Used by LandingScreen
+│   │   ├── WScrollView.tsx   ScrollView that keeps the focused WTextInput above the keyboard, used by CurrencyExchangeScreen
 │   │   ├── WTextInput.tsx    Text field with a symbol prefix, used by CurrencyExchangeScreen
 │   │   ├── WSelect.tsx       Native picker from @expo/ui, used by CurrencyExchangeScreen
 │   │   ├── WSelectControl.ios.tsx / .android.tsx   The picker itself (SwiftUI / Compose)
 │   │   ├── WSelectControlProps.ts   Props shared by both pickers
 │   │   ├── WPressable.tsx    Pressable with Android ripple and iOS pressed colour, used by LandingScreen and WButton
 │   │   └── WButton.tsx       Button built on WPressable, used by CurrencyExchangeScreen
+│   ├── Context/              React contexts shared between components
+│   │   └── FieldFocusContext.ts   Lets WTextInput tell the WScrollView around it that it got focus
 │   └── Utils/
-│       └── Colors.ts         The colour palette, used everywhere
+│       ├── Colors.ts         The colour palette, used everywhere
+│       └── useKeyboardScroll.ts   Hook behind WScrollView: pads the content and scrolls the focused field above the keyboard
 ├── __tests__/
 │   └── App.test.tsx          Render test for App
 ├── android/
