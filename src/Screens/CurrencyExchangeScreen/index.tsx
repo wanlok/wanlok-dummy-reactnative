@@ -32,7 +32,7 @@ const styles = StyleSheet.create({
 export const CurrencyExchangeScreen = () => {
   const [amount, setAmount] = useState('');
   const [from, setFrom] = useState(currencies[0].value);
-  const [to, setTo] = useState(currencies[1].value);
+  const [to, setTo] = useState(currencies[0].value);
   return (
     <SafeAreaView style={styles.container} edges={{ bottom: true }}>
       <View style={{ backgroundColor: Colors.white, padding: 24 }}>
@@ -54,27 +54,6 @@ export const CurrencyExchangeScreen = () => {
           onChange={setFrom}
         />
         <WSelect title="To" options={currencies} value={to} onChange={setTo} />
-        <WTextInput
-          title="Amount"
-          symbol="$"
-          value={amount}
-          setValue={setAmount}
-          isError={false}
-        />
-        <WTextInput
-          title="Amount"
-          symbol="$"
-          value={amount}
-          setValue={setAmount}
-          isError={false}
-        />
-        <WTextInput
-          title="Amount"
-          symbol="$"
-          value={amount}
-          setValue={setAmount}
-          isError={false}
-        />
       </WScrollView>
       <View style={styles.footer}>
         <WButton
